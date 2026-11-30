@@ -43,12 +43,23 @@ const MONTHS = [];
 
 // Courses already held, keyed by the base64 id in the stored url.
 const HELD = new Set();
+// city name (lowercased) -> the distinct {city,country,lat,lng} tuples conferences.js already
+// holds. Used ONLY as a fallback when LOC has no entry for a MER label, and only when the
+// name is unambiguous: "Manchester" is both England and Vermont in this dataset and "Orange"
+// is both California and Connecticut, and guessing between them is how British conferences
+// once got plotted in New England.
+const DATASET_CITY = new Map();
 {
   const src = fs.readFileSync(__dirname + "/../conferences.js", "utf8");
   const C = eval("(function(){" + src + "\nreturn CONFERENCES;})()");
   for (const c of C) {
     const m = /mer\.org\/conference\/+([A-Za-z0-9=+/]+)/.exec(c.url || "");
     if (m) HELD.add(m[1]);
+    if (c.city && c.country && typeof c.lat === "number" && typeof c.lng === "number") {
+      const k = c.city.toLowerCase();
+      if (!DATASET_CITY.has(k)) DATASET_CITY.set(k, new Map());
+      DATASET_CITY.get(k).set(`${c.city}|${c.country}|${c.lat}|${c.lng}`, [c.city, c.country, c.lat, c.lng]);
+    }
   }
 }
 
@@ -58,6 +69,10 @@ const HELD = new Set();
 // Big Sky, Zion -> Springdale, and so on).
 const LOC = {
   "New York, Lake George": ["Lake George", "USA", 43.4275, -73.7126],
+  // Verified 2026-11-30 against the Feb 2028 course page: venue is Edgewood Tahoe, whose
+  // address is Stateline NV. A north-shore venue (e.g. Incline Village) would need its own
+  // entry rather than inheriting this one.
+  "Nevada, Lake Tahoe": ["Stateline", "USA", 38.9622, -119.9407],
   "Switzerland , Lucerne": ["Lucerne", "Switzerland", 47.0502, 8.3093],
   "Croatia, Dubrovnik": ["Dubrovnik", "Croatia", 42.6507, 18.0944],
   "Thailand, Bangkok": ["Bangkok", "Thailand", 13.7563, 100.5018],
@@ -202,11 +217,24 @@ function parseDates(d) {
   for (const r of all) {
     const cid = (r.url.match(/conference\/+([^/"]+)/) || [])[1];
     if (cid && HELD.has(cid)) { skipped++; continue; }
-    const loc = r.loc === "California, Napa/Sonoma"
+    let loc = r.loc === "California, Napa/Sonoma"
       ? (/Sonoma/i.test(r.venue) ? ["Sonoma", "USA", 38.3122, -122.4830] : ["Napa", "USA", 38.2975, -122.2869])
       : LOC[r.loc];
     const dd = parseDates(r.dates);
     const sp = (SPECIALTY.find((x) => x[0].test(r.name)) || [])[1];
+    if (!loc) {
+      // LOC is a second, hand-maintained coordinate table, so a course was being dropped for a
+      // city conferences.js already knew: Bangkok, Cologne, Lucerne (2026-11-23) and Whistler
+      // (2026-11-30) were all lost this way. Prefer the dataset's own coordinates for the city.
+      const tail = (r.loc || "").split(",").pop().trim().toLowerCase();
+      const hits = tail ? DATASET_CITY.get(tail) : null;
+      if (hits && hits.size === 1) {
+        loc = [...hits.values()][0];
+        problems.push(`location taken from dataset, not LOC: ${r.loc} -> ${loc[0]}, ${loc[1]}`);
+      } else if (hits && hits.size > 1) {
+        problems.push(`ambiguous city: ${hits.size} different places named "${tail}" in dataset, refusing to guess: ${r.loc}`);
+      }
+    }
     if (!loc) { problems.push(`no location mapping: ${r.loc}`); continue; }
     if (!dd) { problems.push(`unparsed dates: ${r.dates}`); continue; }
     if (!sp) { problems.push(`no specialty mapping: ${r.name}`); continue; }

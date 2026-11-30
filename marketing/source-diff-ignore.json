@@ -19,6 +19,11 @@
   "name": "Continuous Renal Replacement Therapy (CRRT) University - C",
   "reason": "hands-on skills training"
  },
+ "cloudcme:cchmc:66416": {
+  "declined": "2026-11-30",
+  "name": "feminPEM 3.5.2027",
+  "reason": "physician wellness and career development: 9 AMA PRA Category 1 credits but the programme is narrative medicine, work-life value mapping, second-victim syndrome, menopause, disability insurance and financial wellness, with no clinical PEM content"
+ },
  "cloudcme:cchmc:66524": {
   "declined": "2026-10-20",
   "name": "Rooted in Relationships: Safety, Stability, Connection",
@@ -43,6 +48,16 @@
   "declined": "2026-10-20",
   "name": "Pediatric Anesthesia Point of Care Ultrasound Course",
   "reason": "hands-on skills course"
+ },
+ "cloudcme:chop:22943": {
+  "declined": "2026-11-16",
+  "name": "2027 Short Course on Multilingual Approaches to Research",
+  "reason": "research-skills short course, not clinical CME: teaches multilingual research methods, audience listed as Family Medicine/Nursing/Pediatrics/Psychiatry. Same class as the research-ethics and study-development patterns already in JUNK."
+ },
+ "cloudcme:chop:23511": {
+  "declined": "2026-11-30",
+  "name": "2027 CHOP Studio Writing Retreat",
+  "reason": "faculty development, not clinical CME: its own description calls it protected writing time for faculty and fellows with baseline experience in scholarship"
  },
  "cloudcme:intermountain:60843": {
   "declined": "2026-10-20",
@@ -73,6 +88,11 @@
   "declined": "2026-10-20",
   "name": "Brain Stimulation Intensive Course - ECT Track",
   "reason": "training course, not a meeting"
+ },
+ "cloudcme:nationwidechildrens:56820": {
+  "declined": "2026-11-30",
+  "name": "2nd Annual Pediatric Vital Signs Summit: Improving Child Health Together",
+  "reason": "internal population-health collaborative across NCH's eight Pediatric Vital Signs domains (infant mortality, kindergarten readiness, high-school graduation); registration via NCH single sign-on; no mappable clinical specialty"
  },
  "cloudcme:northwestern:126806": {
   "declined": "2026-09-09",
@@ -123,6 +143,11 @@
   "declined": "2026-10-20",
   "name": "Train New Trainers (TNT) Essentials of Primary Care Child Psychiatry",
   "reason": "faculty development, explicitly train-the-trainer"
+ },
+ "cloudcme:uci:11237": {
+  "declined": "2026-11-30",
+  "name": "36th Annual Health Care Forecast Conference",
+  "reason": "health policy and physician leadership, not clinical; no mappable specialty (same class as cedars:33778)"
  },
  "cloudcme:ucsf:20059": {
   "declined": "2026-09-09",
@@ -338,10 +363,5 @@
   "declined": "2026-09-09",
   "name": "11th Annual Connecticut Mandates Symposium",
   "reason": "state licensure-mandate training, not a specialty conference"
- },
- "cloudcme:chop:22943": {
-  "declined": "2026-11-16",
-  "name": "2027 Short Course on Multilingual Approaches to Research",
-  "reason": "research-skills short course, not clinical CME: teaches multilingual research methods, audience listed as Family Medicine/Nursing/Pediatrics/Psychiatry. Same class as the research-ethics and study-development patterns already in JUNK."
  }
 }

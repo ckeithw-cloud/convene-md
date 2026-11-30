@@ -56,7 +56,6 @@
 /city/kaohsiung/                    /country/taiwan/            301
 /city/king-of-prussia/              /country/usa/               301
 /city/la-jolla/                     /country/usa/               301
-/city/little-rock/                  /country/usa/               301
 /city/machu-picchu/                 /country/peru/              301
 /city/mackinac-island/              /country/usa/               301
 /city/madrid/                       /country/spain/             301
@@ -88,7 +87,6 @@
 /city/stanford/                     /country/usa/               301
 /city/surabaya/                     /country/indonesia/         301
 /city/the-woodlands/                /country/usa/               301
-/city/tucson/                       /country/usa/               301
 /city/tunis/                        /browse/                    301
 /city/visegrad/                     /country/hungary/           301
 /city/wuhan/                        /country/china/             301
@@ -102,4 +100,8 @@
 /country/sri-lanka/                 /browse/                    301
 /country/tunisia/                   /browse/                    301
 /country/uruguay/                   /browse/                    301
+/city/hangzhou/                     /country/china/             301
+/city/pasay-city/                   /country/philippines/       301
+/city/prague/                       /country/czech-republic/    301
+/city/utrecht/                      /country/netherlands/       301
 # BUILD:RETIRED-HUBS:END

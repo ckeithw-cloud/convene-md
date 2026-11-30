@@ -920,6 +920,14 @@
   "credits": "16"
  },
  {
+  "url": "https://www.mer.org/conference//MTQ5Mw==",
+  "name": "Internal Medicine for Primary Care: Derm/Gyn/ID/Pain",
+  "dates": "Jul 15-18, 2027",
+  "loc": "British Columbia, Whistler",
+  "venue": "Fairmont Chateau Whistler",
+  "credits": "16"
+ },
+ {
   "url": "https://www.mer.org/conference//MTM3Mg==",
   "name": "Internal Medicine for Primary Care: Derm/Endo/Nephro",
   "dates": "Jul 16-18, 2027",
@@ -1160,6 +1168,14 @@
   "credits": "12"
  },
  {
+  "url": "https://www.mer.org/conference//MTQ5OA==",
+  "name": "Internal Medicine for Primary Care: Gastro/Psych/Pulm",
+  "dates": "Sep 24-26, 2027",
+  "loc": "Vermont, Manchester",
+  "venue": "The Equinox Golf Resort & Spa",
+  "credits": "12"
+ },
+ {
   "url": "https://www.mer.org/conference//MTQxNg==",
   "name": "Internal Medicine for Primary Care: Derm/Gyn/Neuro",
   "dates": "Oct 01-03, 2027",
@@ -1173,6 +1189,14 @@
   "dates": "Oct 01-03, 2027",
   "loc": "Colorado, Rocky Mountain National Park",
   "venue": "Holiday Inn Estes Park",
+  "credits": "12"
+ },
+ {
+  "url": "https://www.mer.org/conference//MTQ5NA==",
+  "name": "Internal Medicine for Primary Care: Cannabis/Neuro/Sports Med",
+  "dates": "Oct 08-10, 2027",
+  "loc": "Texas, San Antonio",
+  "venue": "La Cantera Resort & Spa, A Signia Hilton Resort",
   "credits": "12"
  },
  {
@@ -1208,11 +1232,11 @@
   "credits": "16"
  },
  {
-  "url": "https://www.mer.org/conference//MTQyNw==",
-  "name": "Cardiology & Pulmonology for Primary Care",
+  "url": "https://www.mer.org/conference//MTQ0Mg==",
+  "name": "Internal Medicine for Primary Care: Geri/ID/Ortho",
   "dates": "Oct 15-17, 2027",
-  "loc": "Florida, Walt Disney World® Resort",
-  "venue": "Disney's Grand Floridian Resort & Spa",
+  "loc": "New York, New York",
+  "venue": "New York Marriott Marquis",
   "credits": "12"
  },
  {
@@ -1224,11 +1248,11 @@
   "credits": "12"
  },
  {
-  "url": "https://www.mer.org/conference//MTQ0Mg==",
-  "name": "Internal Medicine for Primary Care: Geri/ID/Ortho",
+  "url": "https://www.mer.org/conference//MTQyNw==",
+  "name": "Cardiology & Pulmonology for Primary Care",
   "dates": "Oct 15-17, 2027",
-  "loc": "New York, New York",
-  "venue": "New York Marriott Marquis",
+  "loc": "Florida, Walt Disney World® Resort",
+  "venue": "Disney's Grand Floridian Resort & Spa",
   "credits": "12"
  },
  {
@@ -1400,19 +1424,19 @@
   "credits": "12"
  },
  {
-  "url": "https://www.mer.org/conference//MTQ1Mg==",
-  "name": "Internal Medicine for Primary Care: Cardio/Pod/Pulm/Rad",
-  "dates": "Dec 02-05, 2027",
-  "loc": "Florida, Walt Disney World® Resort",
-  "venue": "Disney's Grand Floridian Resort & Spa",
-  "credits": "16"
- },
- {
   "url": "https://www.mer.org/conference//MTQ1Mw==",
   "name": "Internal Medicine for Primary Care: Cardio/Derm/Nephro/ Palliative",
   "dates": "Dec 02-05, 2027",
   "loc": "Florida, Key West",
   "venue": "Opal Key Resort & Marina",
+  "credits": "16"
+ },
+ {
+  "url": "https://www.mer.org/conference//MTQ1Mg==",
+  "name": "Internal Medicine for Primary Care: Cardio/Pod/Pulm/Rad",
+  "dates": "Dec 02-05, 2027",
+  "loc": "Florida, Walt Disney World® Resort",
+  "venue": "Disney's Grand Floridian Resort & Spa",
   "credits": "16"
  },
  {
@@ -1424,19 +1448,19 @@
   "credits": "16"
  },
  {
-  "url": "https://www.mer.org/conference//MTQ2MQ==",
-  "name": "Cardiology & Pulmonology for Primary Care",
+  "url": "https://www.mer.org/conference//MTQ5NQ==",
+  "name": "Internal Medicine for Primary Care: Gastro/Gyn/Psych",
   "dates": "Dec 10-12, 2027",
-  "loc": "Arizona, Scottsdale",
-  "venue": "Fairmont Princess Scottsdale",
+  "loc": "Colorado, Colorado Springs",
+  "venue": "The Broadmoor",
   "credits": "12"
  },
  {
-  "url": "https://www.mer.org/conference//MTQ2Mg==",
-  "name": "Internal Medicine for Primary Care: Derm/ID/Rheum",
+  "url": "https://www.mer.org/conference//MTQ2NQ==",
+  "name": "Internal Medicine for Primary Care: Endo/Men's Uro/Psych",
   "dates": "Dec 10-12, 2027",
-  "loc": "Florida, Walt Disney World® Resort",
-  "venue": "Disney's Yacht & Beach Club Resorts",
+  "loc": "California, San Diego",
+  "venue": "Hotel del Coronado",
   "credits": "12"
  },
  {
@@ -1448,11 +1472,19 @@
   "credits": "12"
  },
  {
-  "url": "https://www.mer.org/conference//MTQ2NQ==",
-  "name": "Internal Medicine for Primary Care: Endo/Men's Uro/Psych",
+  "url": "https://www.mer.org/conference//MTQ2Mg==",
+  "name": "Internal Medicine for Primary Care: Derm/ID/Rheum",
   "dates": "Dec 10-12, 2027",
-  "loc": "California, San Diego",
-  "venue": "Hotel del Coronado",
+  "loc": "Florida, Walt Disney World® Resort",
+  "venue": "Disney's Yacht & Beach Club Resorts",
+  "credits": "12"
+ },
+ {
+  "url": "https://www.mer.org/conference//MTQ2MQ==",
+  "name": "Cardiology & Pulmonology for Primary Care",
+  "dates": "Dec 10-12, 2027",
+  "loc": "Arizona, Scottsdale",
+  "venue": "Fairmont Princess Scottsdale",
   "credits": "12"
  },
  {
@@ -1566,6 +1598,22 @@
   "loc": "Hawaii, Kauai, Poipu",
   "venue": "Grand Hyatt Kauai Resort & Spa",
   "credits": "20"
+ },
+ {
+  "url": "https://www.mer.org/conference//MTQ5Ng==",
+  "name": "Internal Medicine for Primary Care: Ophth/Psych/Pulm",
+  "dates": "Feb 18-20, 2028",
+  "loc": "California, Palm Springs",
+  "venue": "Grand Hyatt Indian Wells Resort & Villas",
+  "credits": "12"
+ },
+ {
+  "url": "https://www.mer.org/conference//MTQ5Nw==",
+  "name": "Internal Medicine for Primary Care: ID/Ortho/Pulm",
+  "dates": "Feb 18-20, 2028",
+  "loc": "Nevada, Lake Tahoe",
+  "venue": "Edgewood Tahoe",
+  "credits": "12"
  },
  {
   "url": "https://www.mer.org/conference//MTQ1NQ==",
