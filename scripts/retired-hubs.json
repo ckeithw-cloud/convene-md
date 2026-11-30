@@ -115,10 +115,6 @@
     "to": "/country/hong-kong-sar/",
     "retired": "2026-11-23"
   },
-  "/city/hyderabad/": {
-    "to": "/country/india/",
-    "retired": "2026-10-28"
-  },
   "/city/isle-of-palms/": {
     "to": "/country/usa/",
     "retired": "2026-10-20"
