@@ -46,6 +46,7 @@
 /city/florianopolis/                /country/brazil/            301
 /city/frankfurt/                    /country/germany/           301
 /city/guanacaste/                   /country/costa-rica/        301
+/city/hangzhou/                     /country/china/             301
 /city/hobart/                       /country/australia/         301
 /city/hong-kong/                    /country/hong-kong-sar/     301
 /city/hyderabad/                    /country/india/             301
@@ -73,8 +74,10 @@
 /city/olympic-valley/               /country/usa/               301
 /city/oslo/                         /country/norway/            301
 /city/palo-alto/                    /country/usa/               301
+/city/pasay-city/                   /country/philippines/       301
 /city/penang/                       /country/malaysia/          301
 /city/portland/                     /country/usa/               301
+/city/prague/                       /country/czech-republic/    301
 /city/rimini/                       /country/italy/             301
 /city/rio-de-janeiro/               /country/brazil/            301
 /city/riyadh/                       /country/saudi-arabia/      301
@@ -88,6 +91,7 @@
 /city/surabaya/                     /country/indonesia/         301
 /city/the-woodlands/                /country/usa/               301
 /city/tunis/                        /browse/                    301
+/city/utrecht/                      /country/netherlands/       301
 /city/visegrad/                     /country/hungary/           301
 /city/wuhan/                        /country/china/             301
 /city/xian/                         /country/china/             301
@@ -100,8 +104,4 @@
 /country/sri-lanka/                 /browse/                    301
 /country/tunisia/                   /browse/                    301
 /country/uruguay/                   /browse/                    301
-/city/hangzhou/                     /country/china/             301
-/city/pasay-city/                   /country/philippines/       301
-/city/prague/                       /country/czech-republic/    301
-/city/utrecht/                      /country/netherlands/       301
 # BUILD:RETIRED-HUBS:END

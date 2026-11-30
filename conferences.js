@@ -21518,9 +21518,9 @@ const CONFERENCES = [
     country: "Bangladesh",
     lat: 23.8103,
     lng: 90.4125,
-    url: "https://www.apasl.info/",
+    url: "https://apasl-stc2026dhaka.org/",
     organizer: "Asian Pacific Association for the Study of the Liver",
-    description: "A single-topic conference on MAFLD and evidence-based multidisciplinary care."
+    description: "A single-topic conference on MAFLD and evidence-based multidisciplinary care, at the InterContinental Dhaka."
   },
   {
     name: "57th American Pancreatic Association Annual Meeting",
@@ -28549,5 +28549,19 @@ const CONFERENCES = [
     url: "https://www.mer.org/conference//MTQ5Nw==",
     organizer: "Medical Education Resources (MER)",
     description: "Destination primary care CME at Edgewood Tahoe, offering 12 AMA PRA Category 1 Credits."
+  },
+  {
+    name: "BSM CON 2026 - 25th International Congress & Scientific Seminar",
+    specialty: "Internal Medicine",
+    year: 2026,
+    startDate: "2026-12-04",
+    endDate: "2026-12-06",
+    city: "Dhaka",
+    country: "Bangladesh",
+    lat: 23.8103,
+    lng: 90.4125,
+    url: "https://bsmedicine.org/bsm-con/",
+    organizer: "Bangladesh Society of Medicine",
+    description: "25th International Congress and Scientific Seminar of the Bangladesh Society of Medicine, at the Bangladesh China Friendship Conference Centre, Agargaon."
   }
 ];
