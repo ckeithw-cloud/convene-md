@@ -103,4 +103,17 @@
 /country/sri-lanka/                 /browse/                    301
 /country/tunisia/                   /browse/                    301
 /country/uruguay/                   /browse/                    301
+/country/bahrain/                   /browse/                    301
+/country/bangladesh/                /browse/                    301
+/country/malawi/                    /browse/                    301
+/country/uganda/                    /browse/                    301
+/city/ann-arbor/                    /country/usa/               301
+/city/cardiff/                      /country/uk/                301
+/city/dhaka/                        /browse/                    301
+/city/hyderabad/                    /country/india/             301
+/city/jeddah/                       /country/saudi-arabia/      301
+/city/maastricht/                   /country/netherlands/       301
+/city/manila/                       /country/philippines/       301
+/city/shenzhen/                     /country/china/             301
+/city/somerville/                   /country/usa/               301
 # BUILD:RETIRED-HUBS:END

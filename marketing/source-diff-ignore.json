@@ -29,6 +29,16 @@
   "name": "Rooted in Relationships: Safety, Stability, Connection",
   "reason": "child-welfare training at an education service centre, not physician CME"
  },
+ "cloudcme:cchmc:67726": {
+  "declined": "2026-12-10",
+  "name": "Continuous Renal Replacement Therapy (CRRT) University - C",
+  "reason": "hands-on skills training; the 2027 edition of cloudcme:cchmc:66026, declined 2026-10-20 under a different EID"
+ },
+ "cloudcme:cchmc:67727": {
+  "declined": "2026-12-10",
+  "name": "Continuous Renal Replacement Therapy (CRRT) University - P",
+  "reason": "hands-on skills training; the 2027 edition of cloudcme:cchmc:66025, declined 2026-10-20 under a different EID"
+ },
  "cloudcme:cedars:33778": {
   "declined": "2026-09-09",
   "name": "2026 Patient Safety Symposium: Learning from Errors, Desig",
@@ -89,6 +99,11 @@
   "name": "Brain Stimulation Intensive Course - ECT Track",
   "reason": "training course, not a meeting"
  },
+ "cloudcme:nationwidechildrens:55551": {
+  "declined": "2026-12-10",
+  "name": "2027 Ohio EMSC Conference",
+  "reason": "prehospital EMS conference: accreditation is dominated by EMS Pediatric, Trauma and general attendance hours, physician credit incidental"
+ },
  "cloudcme:nationwidechildrens:56820": {
   "declined": "2026-11-30",
   "name": "2nd Annual Pediatric Vital Signs Summit: Improving Child Health Together",
@@ -108,6 +123,16 @@
   "declined": "2026-10-27",
   "name": "Camp CME 2027",
   "reason": "specialty 'Non-clinical' - a leadership retreat for CE/CPD administrators, not clinician CME, despite the Acadia National Park location"
+ },
+ "cloudcme:stanford:60413": {
+  "declined": "2026-12-10",
+  "name": "Pediatric Procedural Skills Boot Camp",
+  "reason": "a hands-on procedural skills course, not a conference: it does carry 5.00 AMA PRA Category 1 and a physician-only audience, so this is the same editorial line as CRRT University rather than a credential failure"
+ },
+ "cloudcme:stanford:60471": {
+  "declined": "2026-12-10",
+  "name": "Updates Relevant for the Advanced Vestibular Rehabilitatio",
+  "reason": "no AMA PRA Category 1 credit offered at all; audience and accreditation are Occupational and Physical Therapy"
  },
  "cloudcme:uams:75717": {
   "declined": "2026-10-27",
@@ -152,7 +177,7 @@
  "cloudcme:ucsf:20059": {
   "declined": "2026-09-09",
   "name": "CH/UCSF/FCMS Health Conference 2026",
-  "reason": "ambiguous — organisers and scope not identifiable"
+  "reason": "ambiguous \u2014 organisers and scope not identifiable"
  },
  "cloudcme:ucsf:22106": {
   "declined": "2026-09-09",
@@ -162,7 +187,7 @@
  "cloudcme:ucsf:23364": {
   "declined": "2026-11-02",
   "name": "Psychedelics Summit for First Responders and Frontline Clinicians",
-  "reason": "cannot map confidently — listed specialties (Anesthesiology Critical Care, EMS, Emergency Medicine, Hospice & Palliative) do not converge, and the subject points at Psychiatry, which is not among them; title also leads with a non-physician audience"
+  "reason": "cannot map confidently \u2014 listed specialties (Anesthesiology Critical Care, EMS, Emergency Medicine, Hospice & Palliative) do not converge, and the subject points at Psychiatry, which is not among them; title also leads with a non-physician audience"
  },
  "cloudcme:umaryland:29433": {
   "declined": "2026-10-20",
@@ -212,7 +237,7 @@
  "cloudcme:umich:82209": {
   "declined": "2026-09-09",
   "name": "The One and Only NICER: Cytokines, Connections, and the Pr",
-  "reason": "ambiguous specialty — no description published, cannot map to one of the 46"
+  "reason": "ambiguous specialty \u2014 no description published, cannot map to one of the 46"
  },
  "cloudcme:umich:93257": {
   "declined": "2026-09-09",
@@ -222,7 +247,7 @@
  "cloudcme:umich:93321": {
   "declined": "2026-09-09",
   "name": "2026 Michigan Work Society Meeting",
-  "reason": "ambiguous — cannot determine specialty or scope"
+  "reason": "ambiguous \u2014 cannot determine specialty or scope"
  },
  "cloudcme:umich:93428": {
   "declined": "2026-09-09",
@@ -252,7 +277,7 @@
  "cloudcme:umich:93675": {
   "declined": "2026-09-28",
   "name": "MOQC Gynecologic Oncology Biannual Meeting",
-  "reason": "Michigan Oncology Quality Consortium collaborative business meeting — administrator-weighted audience, not a conference anyone travels for"
+  "reason": "Michigan Oncology Quality Consortium collaborative business meeting \u2014 administrator-weighted audience, not a conference anyone travels for"
  },
  "cloudcme:umich:93777": {
   "declined": "2026-09-18",
@@ -262,7 +287,7 @@
  "cloudcme:uofuhealth:83881": {
   "declined": "2026-09-09",
   "name": "Revere Elevate MSK",
-  "reason": "ambiguous — no description, unclear format"
+  "reason": "ambiguous \u2014 no description, unclear format"
  },
  "cloudcme:uofuhealth:83886": {
   "declined": "2026-09-09",
@@ -282,12 +307,12 @@
  "cloudcme:uofuhealth:84101": {
   "declined": "2026-09-28",
   "name": "Cardiovascular, Renal and Metabolism Center (CRMC)",
-  "reason": "U of Utah; 7.5 Cat 1 and real, but the listing gives no city at all (venue field is bare ', UT') — re-check when a venue is published"
+  "reason": "U of Utah; 7.5 Cat 1 and real, but the listing gives no city at all (venue field is bare ', UT') \u2014 re-check when a venue is published"
  },
  "cloudcme:uofuhealth:84252": {
   "declined": "2026-10-05",
   "name": "Cancer Pain Summit",
-  "reason": "U of Utah; 17.5 Cat 1 over 4 days and clearly real, but the listing again gives no city (bare ', UT') — same defect as CRMC. Re-check when a venue is published"
+  "reason": "U of Utah; 17.5 Cat 1 over 4 days and clearly real, but the listing again gives no city (bare ', UT') \u2014 same defect as CRMC. Re-check when a venue is published"
  },
  "cloudcme:uofuhealth:84258": {
   "declined": "2026-10-27",
@@ -304,10 +329,15 @@
   "name": "Presentation Mastery for Healthcare Professionals Fall",
   "reason": "presentation-skills training, not a conference"
  },
+ "cloudcme:upenn:102552": {
+  "declined": "2026-12-10",
+  "name": "University of Pennsylvania Comprehensive Gastroenterology ",
+  "reason": "reports 130.50 credit hours against a two-day listing and carries a \"CREDITS PER DAY\" table: an enduring or multi-session series, not one dated conference. Worth re-checking if it ever reports a conference-sized credit figure"
+ },
  "cloudcme:uva:32896": {
   "declined": "2026-11-09",
   "name": "Effective Coping and Communication Skills (ECCS) 2027",
-  "reason": "remedial/behavioural programme for referred clinicians, not a conference — $6,000, enrolment eligibility screened by the director, relapse-prevention content"
+  "reason": "remedial/behavioural programme for referred clinicians, not a conference \u2014 $6,000, enrolment eligibility screened by the director, relapse-prevention content"
  },
  "cloudcme:uw:17846": {
   "declined": "2026-10-20",
@@ -348,6 +378,11 @@
   "declined": "2026-10-20",
   "name": "Point of Care Ultrasound Half-Day in Person CELA Workshop",
   "reason": "half-day skills workshop"
+ },
+ "cloudcme:vumc:136570": {
+  "declined": "2026-12-10",
+  "name": "LifeFlight Critical Care Transport Simulation - 1/7/2027 (",
+  "reason": "its own title says \"(recurring)\": a repeating transport-simulation course, not a dated conference"
  },
  "cloudcme:washu:65164": {
   "declined": "2026-09-09",

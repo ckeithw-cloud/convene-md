@@ -1,117 +1,5 @@
 [
  {
-  "url": "https://www.mer.org/conference//MTI3Nw==",
-  "name": "Internal Medicine for Primary Care: Cardio/Geri/Gyn/Tox",
-  "dates": "Nov 01-05, 2026",
-  "loc": "Hawaii, Maui, Wailea",
-  "venue": "Andaz Maui at Wailea Resort",
-  "credits": "20"
- },
- {
-  "url": "https://www.mer.org/conference//MTI1MA==",
-  "name": "Internal Medicine for Primary Care: Cardio/Geri/Medicolegal/Onc",
-  "dates": "Nov 05-08, 2026",
-  "loc": "Florida, Walt Disney World® Resort",
-  "venue": "Disney's Yacht & Beach Club Resorts",
-  "credits": "16"
- },
- {
-  "url": "https://www.mer.org/conference//MTI5Mg==",
-  "name": "Cardiology & Pulmonology for Primary Care",
-  "dates": "Nov 06-08, 2026",
-  "loc": "California, San Diego",
-  "venue": "Hotel del Coronado",
-  "credits": "12"
- },
- {
-  "url": "https://www.mer.org/conference//MTMzMQ==",
-  "name": "Internal Medicine for Primary Care: Derm/Endo/Gastro",
-  "dates": "Nov 06-08, 2026",
-  "loc": "Rhode Island, Newport",
-  "venue": "Hotel Viking",
-  "credits": "12"
- },
- {
-  "url": "https://www.mer.org/conference//MTMwMw==",
-  "name": "Internal Medicine for Primary Care: Derm/Endo/ID/Sleep",
-  "dates": "Nov 10-13, 2026",
-  "loc": "Japan, Kyoto",
-  "venue": "Four Seasons Hotel Kyoto",
-  "credits": "16"
- },
- {
-  "url": "https://www.mer.org/conference//MTI1MQ==",
-  "name": "Internal Medicine for Primary Care: Cannabis/Cardio/Gyn/Ortho",
-  "dates": "Nov 12-15, 2026",
-  "loc": "Aruba, Palm Beach",
-  "venue": "The Ritz-Carlton, Aruba",
-  "credits": "16"
- },
- {
-  "url": "https://www.mer.org/conference//MTI1Mw==",
-  "name": "Internal Medicine for Primary Care: Cardio/Geri/Pain",
-  "dates": "Nov 13-15, 2026",
-  "loc": "Arizona, Phoenix",
-  "venue": "Arizona Biltmore",
-  "credits": "12"
- },
- {
-  "url": "https://www.mer.org/conference//MTI1NA==",
-  "name": "Internal Medicine for Primary Care: Endo/Pod/Pulm",
-  "dates": "Nov 13-15, 2026",
-  "loc": "Florida, Universal Studios",
-  "venue": "Universal Helios Grand Hotel",
-  "credits": "12"
- },
- {
-  "url": "https://www.mer.org/conference//MTI1NQ==",
-  "name": "Dermatology for Primary Care",
-  "dates": "Nov 13-15, 2026",
-  "loc": "Nevada, Las Vegas",
-  "venue": "Caesars Palace",
-  "credits": "12"
- },
- {
-  "url": "https://www.mer.org/conference//MTI5OA==",
-  "name": "Internal Medicine for Primary Care: Derm/Neuro/Psych/Sports Med",
-  "dates": "Nov 15-19, 2026",
-  "loc": "Hawaii, Maui, Ka'anapali",
-  "venue": "The Westin Maui Resort & Spa Kaanapali",
-  "credits": "20"
- },
- {
-  "url": "https://www.mer.org/conference//MTI1OQ==",
-  "name": "Internal Medicine for Primary Care: Gastro/Neuro/Onc/Pulm",
-  "dates": "Nov 19-22, 2026",
-  "loc": "California, Disneyland® Resort",
-  "venue": "Disney's Grand Californian Hotel & Spa",
-  "credits": "16"
- },
- {
-  "url": "https://www.mer.org/conference//MTI5NA==",
-  "name": "Internal Medicine for Primary Care: Geri/ID/Neuro/Rheum",
-  "dates": "Nov 19-22, 2026",
-  "loc": "Florida, Key West",
-  "venue": "Casa Marina Key West, Curio Collection by Hilton",
-  "credits": "16"
- },
- {
-  "url": "https://www.mer.org/conference//MTI2MQ==",
-  "name": "Rheumatology & Musculoskeletal Medicine for Primary Care",
-  "dates": "Nov 20-22, 2026",
-  "loc": "Florida, Walt Disney World® Resort",
-  "venue": "Disney's Yacht & Beach Club Resorts",
-  "credits": "12"
- },
- {
-  "url": "https://www.mer.org/conference//MTI2Mg==",
-  "name": "Internal Medicine for Primary Care: Cardio/Psych/Urgent Care",
-  "dates": "Nov 23-25, 2026",
-  "loc": "Nevada, Las Vegas",
-  "venue": "The Venetian",
-  "credits": "12"
- },
- {
   "url": "https://www.mer.org/conference//MTI3NA==",
   "name": "Internal Medicine for Primary Care: Derm/Geri/Gyn/Rheum",
   "dates": "Dec 03-06, 2026",
@@ -905,7 +793,7 @@
  },
  {
   "url": "https://www.mer.org/conference//MTM2NQ==",
-  "name": "Internal Medicine for Primary Care: Cannabis/Endo/ENT/Vasc",
+  "name": "Internal Medicine for Primary Care: Cannabis/Endo/ENT/Rheum",
   "dates": "Jul 11-15, 2027",
   "loc": "Hawaii, Oahu, Ko Olina",
   "venue": "Aulani, A Disney Resort & Spa",
@@ -1065,7 +953,7 @@
  },
  {
   "url": "https://www.mer.org/conference//MTQ3NA==",
-  "name": "Internal Medicine for Primary Care: Gyn/ID/Vasc",
+  "name": "Internal Medicine for Primary Care: Derm/Gyn/ID",
   "dates": "Sep 01-03, 2027",
   "loc": "Maine, Bar Harbor",
   "venue": "Harborside Hotel, Spa, & Marina",
@@ -1348,7 +1236,7 @@
   "name": "Internal Medicine for Primary Care: Cardio/Derm/Geri/Psych",
   "dates": "Nov 09-12, 2027",
   "loc": "Thailand, Bangkok",
-  "venue": "The Peninsula Bangkok",
+  "venue": "The Athenee Hotel, A Luxury Collection Hotel, Bangkok",
   "credits": "16"
  },
  {
@@ -1613,6 +1501,22 @@
   "dates": "Feb 18-20, 2028",
   "loc": "Nevada, Lake Tahoe",
   "venue": "Edgewood Tahoe",
+  "credits": "12"
+ },
+ {
+  "url": "https://www.mer.org/conference//MTQ5OQ==",
+  "name": "Internal Medicine for Primary Care: Addiction/ID/Neuro/Psych",
+  "dates": "Feb 20-24, 2028",
+  "loc": "Hawaii, Maui, Wailea",
+  "venue": "Grand Wailea, A Waldorf Astoria Resort",
+  "credits": "20"
+ },
+ {
+  "url": "https://www.mer.org/conference//MTUwMA==",
+  "name": "Internal Medicine for Primary Care: Genetics/Rheum/Sleep",
+  "dates": "Feb 25-27, 2028",
+  "loc": "Arizona, Scottsdale",
+  "venue": "Fairmont Princess Scottsdale",
   "credits": "12"
  },
  {
