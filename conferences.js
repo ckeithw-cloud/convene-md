@@ -3584,7 +3584,7 @@ const CONFERENCES = [
     country: "South Korea",
     lat: 37.5665,
     lng: 126.9780,
-    url: "http://www.katrdic.org",
+    url: "https://www.katrdic.org",
     organizer: "Korean Academy of Tuberculosis and Respiratory Diseases",
     description: "Korea's national respiratory and tuberculosis congress, held as an international meeting."
   },
@@ -7028,7 +7028,7 @@ const CONFERENCES = [
     country: "India",
     lat: 23.2156,
     lng: 72.6369,
-    url: "http://ioacon2026gujarat.com/",
+    url: "https://ioacon2026gujarat.com/",
     organizer: "Indian Orthopaedic Association",
     description: "National orthopaedics congress at Mahatma Mandir, expecting over 8,000 delegates."
   },
@@ -19460,7 +19460,7 @@ const CONFERENCES = [
     country: "USA",
     lat: 32.7765,
     lng: -79.9311,
-    url: "http://ipta2027.org/",
+    url: "https://ipta2027.org/",
     organizer: "International Pediatric Transplant Association",
     description: "A Section of The Transplantation Society; dates published on the TTS official-section calendar."
   },
@@ -19474,7 +19474,7 @@ const CONFERENCES = [
     country: "USA",
     lat: 41.8781,
     lng: -87.6298,
-    url: "http://splitmeeting.org/",
+    url: "https://splitmeeting.org/",
     organizer: "Society of Pediatric Liver Transplantation",
     description: "At The Drake Hotel, hosted locally by Lurie Children's Hospital of Chicago."
   },
@@ -19516,7 +19516,7 @@ const CONFERENCES = [
     country: "Canada",
     lat: 45.5019,
     lng: -73.5674,
-    url: "http://ipita2027.org/",
+    url: "https://ipita2027.org/",
     organizer: "International Pancreas and Islet Transplant Association",
     description: "A Section of The Transplantation Society."
   },
@@ -28588,7 +28588,7 @@ const CONFERENCES = [
     country: "India",
     lat: 19.076,
     lng: 72.8777,
-    url: "http://aoiconmumbai2027.com/",
+    url: "https://aoiconmumbai2027.com/",
     organizer: "Association of Otolaryngologists of India",
     description: "Annual national conference of the Association of Otolaryngologists of India, at the Jio World Convention Centre, Bandra Kurla Complex."
   },
