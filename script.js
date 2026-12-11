@@ -561,9 +561,10 @@ document.getElementById("submit-open").addEventListener("click", () => {
 // Kept byte-identical to BANNED_HOSTS in scripts/validate.js, which is canonical and fails
 // the build if the two ever diverge. The form already carries a _gotcha honeypot, which does
 // nothing against these: they are people at conference-marketing firms, not naive bots. Of
-// the first ten submissions this form ever received, nine came from the hosts below -- five
-// from pgconferences, two from longdom via memeetings, two from irisscientificgroup -- and
-// exactly one was a real conference. Screening at submit means the rest never reach the inbox.
+// the first ELEVEN submissions this form ever received, nine came from the hosts below --
+// five from pgconferences, two from longdom via memeetings, two from irisscientificgroup --
+// one was the owner's own wiring test, and exactly one was a real conference. Screening at
+// submit means the rest never reach the inbox. See marketing/submissions.md for the log.
 const BANNED_SUBMIT_HOSTS = /magnusgroup|conferenceseries|conferenceindex|allconferencealert|internationalconferencealert|conferencealerts?\.com|10times|emedevents|clocate|showsbee|pr-medicalevents|vendelux|aconf\.org|longdom|omicsonline|memeetings|scitechnol|hilarispublisher|walshmedicalmedia|pulsus|meetingsint|euroscicon|scientificfederation|coalesceresearch|peersalley|continuumforums|unitedscientificgroup|irisscientificgroup|pgconferences|[a-z]+worldconference\.com/i;
 
 submitForm.addEventListener("submit", async (e) => {

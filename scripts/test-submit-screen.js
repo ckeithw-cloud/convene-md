@@ -1,9 +1,10 @@
 // Does the submission form's host screen still block what actually arrived, and still let
 // real sources through? Run: node scripts/test-submit-screen.js
 //
-// The cases below are not invented. They are the first ten submissions the site's form ever
-// received, read out of the inbox on 2026-12-10: nine were conference-mill events and one,
-// ISET 2027, was a real conference that had sat unread since October. The ALLOW cases are
+// The cases below are not invented. They are the nine distinct submissions the site's form
+// had received as of 2026-12-10, two of which were sent twice for eleven in all: nine of the
+// eleven were conference-mill events, one was the owner's own wiring test, and one, ISET
+// 2027, was a real conference that had sat unread since October. The ALLOW cases are
 // sources the dataset and the December newsletter actually cite, so a pattern that gets too
 // greedy fails here rather than silently dropping genuine submissions.
 //

@@ -83,6 +83,39 @@ then triage the diff's candidates by hand (see `scripts/update-prompt.md` for th
 `scripts/add-conferences.js` to append, and `marketing/source-diff-ignore.json` to record
 declines so they stop resurfacing), and finally `git push` once the result has been read.
 
+### Fifth step: the form's own submissions
+
+Not a script, because nothing in this repo can read the inbox. In the same run, search Gmail
+for
+
+```
+in:inbox subject:"New conference submission"
+```
+
+A thread in the inbox is untriaged; archived means dealt with. Verify each the same way as a
+diff candidate -- at the organising body's own site, never the submission itself -- then
+append the outcome to `marketing/submissions.md` and archive the thread. That log is the
+state, so nothing gets triaged twice.
+
+This step exists because of one entry in it. The form had received eleven submissions in its
+life by 10 Dec 2026: nine were conference-mill events, one was a wiring test, and one was
+ISET 2027, a well-known endovascular meeting that nobody had looked at. It arrived on
+10 October, was found on 10 December, and starts on 18 January. It was five weeks from
+opening when it was finally added, and the only reason it was missed is that it landed in a
+pile that was nine-tenths noise.
+
+Two things changed that pile. The form now screens the submitted url and the optional
+submitter email against the same `BANNED_HOSTS` pattern `scripts/validate.js` uses, so mill
+events are refused at submit and never arrive -- `node scripts/test-submit-screen.js` pins
+that against every submission actually received, and validate fails the build if the two
+copies of the pattern ever drift. And this step makes the remainder something that gets
+looked at weekly rather than eventually. Expect roughly one genuine submission a quarter,
+which is worth a thirty-second check given what one of them was.
+
+A submission is a lead, not a record. The ISET one named the "International Society" when it
+is the Symposium, and Miami when it is Miami Beach -- a separate city here, with its own
+coordinates and hub. Both would have gone in wrong had it been trusted.
+
 `recheck-expired.js` covers the leak the diff cannot see. `diff-sources.js` watches a list
 derived from LIVE entries, so a row leaves its view the moment it expires -- and expiry is
 the dataset's biggest drain (90 expired against 10 found on 9 Nov 2026). The recheck asks

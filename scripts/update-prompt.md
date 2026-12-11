@@ -48,6 +48,10 @@ If a candidate doesn't fit any of the 46 specialty values above, skip it — don
    Pick the specialties with the fewest 2027+ entries that have not been swept in ~6 weeks;
    don't only search surgery, and don't only search the thinnest, or the large specialties
    never get revisited. **Update `marketing/scan-log.md` at the end of every run.**
+   Also read `marketing/submissions.md`. The site's own form is a real if low-volume
+   source — eleven submissions in its first five months, of which exactly one was a
+   genuine conference — and that log records which have already been triaged, so none
+   is examined twice. The README's fifth step covers checking the inbox for new ones.
    Useful query patterns:
    - `"{specialty} congress 2027 location dates"` for each specialty
    - `"{society acronym} annual meeting 2027"`, and better still
