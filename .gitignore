@@ -1,6 +1,10 @@
 .DS_Store
 logs/
 *.log
+# ...but this one is the point: it is the only record in the repo that a scheduled
+# subscriber run happened at all, successful or failed. logs/subscribers.log stays
+# ignored -- that is the verbose local one.
+!marketing/subscribers/runs.log
 node_modules/
 .vscode/
 .idea/

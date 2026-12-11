@@ -1,7 +1,7 @@
 # Monthly subscriber reports
 
 `scripts/subscriber-report.js` pulls the Buttondown list and writes a dated report here on
-the 1st of each month, plus one row in `history.csv`.
+the 1st of each month, plus one row in `history.csv` and one line in `runs.log`.
 
 It reports **segments, not just a total**. That is the whole point: a sponsor buys a
 described audience. "1,400 dermatologists, 62% attending physicians" is a rate card;
@@ -58,5 +58,28 @@ tail -40 logs/subscribers.log
   (10 Aug 2026). Exclude them when quoting segment counts to anyone.
 - **The source column decides where to spend effort.** A page that converts is worth more
   internal links than one that merely gets traffic.
-- Growth is measured against the previous row in `history.csv`, so the series stays
-  meaningful even if a report is missed.
+- **Gross arrivals, not net total.** `joined_since_prev` counts people who arrived since
+  the previous report; the total can barely move while that number is healthy, because
+  never-confirmed signups get dropped off the list afterwards. On 2026-12-10, 19 had joined
+  since 1 November while the total rose by 7, with 12 of the earlier 25 gone against 11
+  recorded as unactivated a month before. Judge acquisition on `joined_since_prev` and
+  treat confirmation as a separate, fixable leak.
+- **`joined_this_month` is near-useless on a scheduled run** and is kept only for
+  continuity. The job fires on the 1st at 08:40, when "this month" is hours old, so it
+  reports ~0 whatever happened. The 0 logged on 2026-11-01 was once read as a flatline when
+  13 people had in fact joined that November. Read `joined_since_prev` with `window_days`.
+- Growth is measured against the previous row in `history.csv` whose date is *before* the
+  current run, so the series stays meaningful if a report is missed and a same-day re-run
+  cannot compare the list against itself.
+
+## When a run fails
+
+`runs.log` records every attempt, successful or not, and is committed. Before it existed a
+failed run wrote nothing to the repo and looked exactly like a quiet month — which is how
+the failed 2026-12-01 run hid six weeks of real growth.
+
+The wrapper now resolves `api.buttondown.com` before each attempt and retries six times
+over about 66 minutes, because the observed failure was launchd firing at 08:40 on a
+just-woken Mac whose Wi-Fi had not reconnected. If every attempt fails it writes a FAILED
+line to `runs.log`, raises a desktop notification, and commits that record. A report whose
+gap from the previous one is 38 days or more says so in its own text.

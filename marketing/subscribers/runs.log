@@ -1,0 +1,9 @@
+# Every attempt by scripts/subscriber-report.sh, successful or not. Committed on purpose:
+# before this existed, a failed run left nothing in the repo and was indistinguishable from
+# a month in which nobody signed up.
+# Entries before 2026-12-10 were reconstructed from logs/subscribers.log.
+2026-09-21T09:43:00-0700	ok	report written
+2026-10-05T11:34:00-0700	ok	report written
+2026-11-01T08:40:12-0700	ok	report written
+2026-12-01T08:40:28-0800	FAILED	getaddrinfo ENOTFOUND api.buttondown.com - no network at the scheduled minute; nothing written, no retry existed yet
+2026-12-10T17:40:00-0800	ok	report written by hand, 9 days late, recovering the missed 1 December run
