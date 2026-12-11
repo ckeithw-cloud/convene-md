@@ -41,7 +41,7 @@ const VALID_SPECIALTIES = new Set([
 // and is the same outfit whose four department mailboxes padded the newsletter list in September.
 // longdom / omicsonline / memeetings added 2026-09-18: the first two submissions through the
 // site's own form were Longdom mill events (one listed Chiba as the city and Tokyo in the blurb).
-const BANNED_HOSTS = /magnusgroup|conferenceseries|conferenceindex|allconferencealert|internationalconferencealert|conferencealerts?\.com|10times|emedevents|clocate|showsbee|pr-medicalevents|vendelux|aconf\.org|longdom|omicsonline|memeetings|scitechnol|hilarispublisher|walshmedicalmedia|pulsus|meetingsint|euroscicon|scientificfederation|coalesceresearch|peersalley|continuumforums|unitedscientificgroup|irisscientificgroup/i;
+const BANNED_HOSTS = /magnusgroup|conferenceseries|conferenceindex|allconferencealert|internationalconferencealert|conferencealerts?\.com|10times|emedevents|clocate|showsbee|pr-medicalevents|vendelux|aconf\.org|longdom|omicsonline|memeetings|scitechnol|hilarispublisher|walshmedicalmedia|pulsus|meetingsint|euroscicon|scientificfederation|coalesceresearch|peersalley|continuumforums|unitedscientificgroup|irisscientificgroup|pgconferences|[a-z]+worldconference\.com/i;
 
 const REQUIRED = ["name", "specialty", "year", "startDate", "endDate", "city",
                   "country", "lat", "lng", "url", "organizer", "description"];
@@ -50,6 +50,22 @@ const ISO = /^\d{4}-\d{2}-\d{2}$/;
 const errors = [];
 const warnings = [];
 const err = (m) => errors.push(m);
+
+// The site's own submission form screens the same hosts before anything reaches the
+// inbox, but it has to carry its own copy of the pattern because script.js cannot import
+// from here. Two copies drift silently, and the cost of drift is a mill event landing in
+// the dataset, so a mismatch is an error rather than a warning.
+(() => {
+  const formScript = path.join(__dirname, "..", "script.js");
+  if (!fs.existsSync(formScript)) { err("script.js missing: cannot check the submit-form host screen"); return; }
+  const js = fs.readFileSync(formScript, "utf8");
+  if (!js.includes(BANNED_HOSTS.source)) {
+    err("script.js does not contain this exact BANNED_HOSTS pattern. The submit form and " +
+        "validate.js must screen the same hosts; update the literal in script.js to:\n  " +
+        BANNED_HOSTS.source);
+  }
+})();
+
 
 CONFERENCES.forEach((c, i) => {
   if (!c || typeof c !== "object") { err(`index ${i}: array hole or non-object`); return; }

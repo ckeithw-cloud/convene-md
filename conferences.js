@@ -28941,5 +28941,19 @@ const CONFERENCES = [
     url: "https://scrippshealthcme.cloud-cme.com/default.aspx?P=0&EID=49641",
     organizer: "Scripps Memorial Hospital La Jolla",
     description: "A one-day trauma research symposium carrying ABOS and ABS maintenance-of-certification credit. 5.00 AMA PRA Category 1 Credits, at the Schaetzel Center."
+  },
+  {
+    name: "ISET 2027 — International Symposium on Endovascular Therapy",
+    specialty: "Vascular Surgery",
+    year: 2027,
+    startDate: "2027-01-18",
+    endDate: "2027-01-21",
+    city: "Miami Beach",
+    country: "USA",
+    lat: 25.7907,
+    lng: -80.13,
+    url: "https://www.hmpglobalevents.com/iset",
+    organizer: "HMP Global",
+    description: "Four days of endovascular therapy covering dialysis access, peripheral and venous intervention, with hands-on sessions. Submitted through the site's own form in October 2026 and verified at the organiser's page."
   }
 ];
