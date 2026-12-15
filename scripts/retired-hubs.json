@@ -1,4 +1,8 @@
 {
+  "/city/ahmedabad/": {
+    "to": "/country/india/",
+    "retired": "2026-12-15"
+  },
   "/city/ann-arbor/": {
     "to": "/country/usa/",
     "retired": "2026-12-10"
@@ -7,9 +11,17 @@
     "to": "/country/turkey/",
     "retired": "2026-11-04"
   },
+  "/city/antwerp/": {
+    "to": "/country/belgium/",
+    "retired": "2026-12-15"
+  },
   "/city/auckland/": {
     "to": "/country/new-zealand/",
     "retired": "2026-11-11"
+  },
+  "/city/aventura/": {
+    "to": "/country/usa/",
+    "retired": "2026-12-15"
   },
   "/city/bariloche/": {
     "to": "/country/argentina/",

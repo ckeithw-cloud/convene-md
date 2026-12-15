@@ -99,6 +99,16 @@
   "name": "Brain Stimulation Intensive Course - ECT Track",
   "reason": "training course, not a meeting"
  },
+ "cloudcme:musc:50556": {
+  "declined": "2026-12-15",
+  "name": "2027 Tobacco Treatment Specialist Training - February Sess",
+  "reason": "a four-day certification training programme, not a conference: its own description says it is \"designed to train multidisciplinary clinicians\" to practise as Tobacco Treatment Specialists. 27.50 AMA PRA Category 1 credits and physicians are listed, so this is the same editorial line as CRRT University and the procedural skills boot camp rather than a credential failure"
+ },
+ "cloudcme:musc:50669": {
+  "declined": "2026-12-15",
+  "name": "2027 Tobacco Treatment Specialist Training - August Sessio",
+  "reason": "the August session of cloudcme:musc:50556, declined the same day for the same reason"
+ },
  "cloudcme:nationwidechildrens:55551": {
   "declined": "2026-12-10",
   "name": "2027 Ohio EMSC Conference",

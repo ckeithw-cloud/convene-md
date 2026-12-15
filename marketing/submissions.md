@@ -21,9 +21,17 @@ few a month and a mill event never needs remembering twice now that the form scr
 | 2026-11-27 | 7th Neurology World Conference 2027, Miami | pgconferences.com | declined: mill. Submitted twice in the same minute |
 | 2026-11-27 | 4th Alzheimer's and Dementia World Conference 2027, Bangkok | pgconferences.com | declined: mill |
 | 2026-12-09 | 6th Addiction World Conference 2027, Miami | pgconferences.com | declined: mill |
+| 2026-12-15 | 17th World Congress on Endometriosis, Istanbul | wce2027.com, via an Istanbul PCO | **ADDED same day.** Genuine: the World Endometriosis Society's own congress. Country given as "Türkiye"; filed as "Turkey", the spelling this dataset already uses |
 
-**11 submissions, 9 distinct events, across 7 inbox threads.** Nine of the eleven came from
-conference mills, one was the owner's own test, and exactly one was a real conference.
+**12 submissions, 10 distinct events, across 8 inbox threads.** Nine of the twelve came from
+conference mills, one was the owner's own test, and two were real conferences.
+
+The second real one, WCE 2027, arrived on 2026-12-15 and was verified, added and archived
+the same morning, because the Monday routine now has a step that looks. The first one took
+two months. That is the whole value of the fifth step, demonstrated on its first run.
+
+It also passed the host screen correctly rather than by luck: wce2027.com and the submitting
+PCO are not mills, so nothing blocked it. No false positive.
 
 ## What that one cost
 

@@ -116,4 +116,7 @@
 /country/tunisia/                   /browse/                    301
 /country/uganda/                    /browse/                    301
 /country/uruguay/                   /browse/                    301
+/city/ahmedabad/                    /country/india/             301
+/city/antwerp/                      /country/belgium/           301
+/city/aventura/                     /country/usa/               301
 # BUILD:RETIRED-HUBS:END
