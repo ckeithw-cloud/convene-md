@@ -40,6 +40,42 @@ clicks land in "direct" and look identical to someone typing the URL.
 | 2026-09-21 | Instagram | POSTED — "New on the map — September" 8-slide carousel, the newsletter's twin. https://www.instagram.com/convene.md/p/DdjwOsomNwD/ | caption #12, images `2026-09-update/slide-0[1-8].png` · bio link set to `https://convene.md/new/` same day, hashtags in first comment. **Check `/new/` in the 28 Sep traffic report — first attributable post** |
 | 2026-09-21 | Instagram | **FOUND: the bio link had been `convene.me` — wrong domain — through all nine previous posts.** Every "link in bio" tap went off-site. This, not just referrer-stripping, is the likely reason Instagram never registered a referral. Fixed by the owner on mobile the same day (web cannot edit links) | now `convene.md/` |
 
+## Search Console, read 2026-12-15
+
+Six "new reason prevents pages from being indexed" notices since August, all still unread
+until today: Page with redirect (2026-10-26, 2026-12-03), Not found 404 (2026-08-17,
+2026-09-16), Duplicate - Google chose different canonical (2026-11-09), and Alternative page
+with proper canonical tag (2026-08-09). The emails carry the reason but never the page list;
+that is behind the console and needs a Google login.
+
+Two of those reasons are testable from outside, so `scripts/audit-sitemap.js` now does it.
+On 2026-12-15 all 298 live sitemap urls returned 200, so the sitemap is clean and those
+notices are Google re-crawling hubs that retired behind 301s as cities fell under MIN_CITY.
+Expected churn, not a build bug -- but each is a page that was ranking and now is not.
+
+November performance, against October:
+
+| | Oct | Nov |
+| --- | ---: | ---: |
+| Clicks | 870 | 1,850 |
+| Impressions | 29.4K | 68.1K |
+| Pages with first impressions | 137 | **36** |
+
+Clicks more than doubled while the number of pages entering search for the first time fell
+by three quarters. Growth came from existing pages ranking better, not from new ones.
+
+Top performing pages: India 133 clicks, China 95, Australia 87. Top growers against October:
+India +111, China +56, UK +55 -- the three the autumn work targeted.
+
+**The queries are the finding.** The best performing query is "medical conferences 2027" with
+eight clicks, out of 1,850. Nothing carries this site; it is almost entirely long tail. And
+the third best is "napcon 2027" -- a specific congress by name. People search for named
+conferences, and convene.md has no per-conference page for them to land on, only hub pages.
+That is the largest structural gap the data shows.
+
+Devices by search clicks: mobile 983, desktop 842. Note that Cloudflare shows the opposite
+split overall, so search arrivals skew mobile while direct and returning traffic skews desktop.
+
 ## Backfill needed
 
 These happened in the days before the log existed but the exact dates were not recorded.
