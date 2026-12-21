@@ -25,7 +25,7 @@ const VALID_SPECIALTIES = new Set([
   "General Surgery", "Cardiothoracic Surgery", "Neurosurgery", "Orthopedic Surgery",
   "Plastic Surgery", "Bariatric Surgery", "Vascular Surgery", "Urology",
   "Colorectal Surgery", "Trauma Surgery", "Surgical Oncology", "Pediatric Surgery",
-  "HPB / Transplant Surgery", "Endocrine / ENT Surgery",
+  "HPB / Transplant Surgery", "Endocrine / ENT Surgery", "Wound Care",
   "Internal Medicine", "Cardiology", "Gastroenterology", "Pulmonology", "Nephrology",
   "Endocrinology", "Rheumatology", "Infectious Disease", "Hematology", "Allergy & Immunology",
   "Medical Oncology", "Radiation Oncology", "Palliative & Supportive Care",
@@ -64,6 +64,37 @@ const err = (m) => errors.push(m);
         "validate.js must screen the same hosts; update the literal in script.js to:\n  " +
         BANNED_HOSTS.source);
   }
+})();
+
+
+// The specialty taxonomy lives in THREE places and none can import from the others:
+// SPECIALTY_GROUPS in script.js (canonical — it also assigns the pin colour), the set above,
+// and SPECIALTIES in scripts/signup-block.js (the submit form's dropdown). Adding "Wound Care"
+// on 2026-12-21 meant editing all three by hand. A specialty present in one list and absent
+// from another fails in a different way in each: an unknown-specialty error here, an
+// uncoloured pin on the map, or a conference nobody can submit. So compare them.
+(() => {
+  const read = (f) => { try { return fs.readFileSync(path.join(__dirname, "..", f), "utf8"); } catch { return null; } };
+  const names = (src, re) => {
+    const m = src && src.match(re);
+    return m ? [...m[0].matchAll(/"([^"]+)"/g)].map((x) => x[1]) : null;
+  };
+  const scriptSrc = read("script.js");
+  const groups = scriptSrc && scriptSrc.match(/const SPECIALTY_GROUPS = \[[\s\S]*?\n\];/);
+  const inScript = groups
+    ? [...groups[0].matchAll(/specialties: \[([\s\S]*?)\]/g)]
+        .flatMap((m) => [...m[1].matchAll(/"([^"]+)"/g)].map((x) => x[1]))
+    : null;
+  const inSignup = names(read("scripts/signup-block.js"), /const SPECIALTIES = \[[\s\S]*?\];/);
+  if (!inScript) { err("could not read SPECIALTY_GROUPS from script.js to check the taxonomy"); return; }
+  if (!inSignup) { err("could not read SPECIALTIES from scripts/signup-block.js to check the taxonomy"); return; }
+  const compare = (list, where) => {
+    const set = new Set(list);
+    for (const sp of VALID_SPECIALTIES) if (!set.has(sp)) err(`taxonomy drift: "${sp}" is in validate.js but not ${where}`);
+    for (const sp of set) if (!VALID_SPECIALTIES.has(sp)) err(`taxonomy drift: "${sp}" is in ${where} but not validate.js`);
+  };
+  compare(inScript, "SPECIALTY_GROUPS in script.js");
+  compare(inSignup, "SPECIALTIES in scripts/signup-block.js");
 })();
 
 

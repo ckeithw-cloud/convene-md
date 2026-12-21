@@ -29207,5 +29207,33 @@ const CONFERENCES = [
     url: "https://aaam2027.org/",
     organizer: "Advances Against Aspergillosis and Mucormycosis",
     description: "The twelfth biennial congress on invasive mould disease, hosted in Brittany with Rennes Teaching Hospital."
+  },
+  {
+    name: "10th Annual Wound Care Conference",
+    specialty: "Wound Care",
+    year: 2027,
+    startDate: "2027-04-08",
+    endDate: "2027-04-09",
+    city: "Billings",
+    country: "USA",
+    lat: 45.7833,
+    lng: -108.5007,
+    url: "https://intermountain.cloud-cme.com/default.aspx?P=0&EID=61588",
+    organizer: "Intermountain Health",
+    description: "Two days at Saint Vincent Billings on wound assessment, debridement and advanced therapies. 11.00 AMA PRA Category 1 credits."
+  },
+  {
+    name: "2027 Stepping Stones to Excellence in Wound Care",
+    specialty: "Wound Care",
+    year: 2027,
+    startDate: "2027-05-07",
+    endDate: "2027-05-07",
+    city: "Richmond",
+    country: "USA",
+    lat: 37.5407,
+    lng: -77.436,
+    url: "https://vcu.cloud-cme.com/default.aspx?P=0&EID=42767",
+    organizer: "Virginia Commonwealth University",
+    description: "A one-day conference at the Marriott Downtown Richmond for surgery, trauma, transplant and primary care. 7.00 AMA PRA Category 1 credits."
   }
 ];

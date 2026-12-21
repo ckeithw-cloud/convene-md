@@ -21,7 +21,7 @@ const SPECIALTIES = [
   "Palliative & Supportive Care","Pathology","Pediatric Surgery","Pediatrics",
   "Physical Medicine & Rehabilitation","Plastic Surgery","Psychiatry","Pulmonology",
   "Radiation Oncology","Radiology","Rheumatology","Sports & Wilderness Medicine","Sports Medicine",
-  "Surgical Oncology","Trauma Surgery","Urology","Vascular Surgery"
+  "Surgical Oncology","Trauma Surgery","Urology","Vascular Surgery","Wound Care"
 ];
 
 const ROLES = ["Physician (MD/DO)", "Resident / Fellow", "NP / PA", "Other"];

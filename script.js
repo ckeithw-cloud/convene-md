@@ -9,7 +9,7 @@ const SPECIALTY_GROUPS = [
       "General Surgery", "Cardiothoracic Surgery", "Neurosurgery", "Orthopedic Surgery",
       "Plastic Surgery", "Bariatric Surgery", "Vascular Surgery", "Urology",
       "Colorectal Surgery", "Trauma Surgery", "Surgical Oncology", "Pediatric Surgery",
-      "HPB / Transplant Surgery", "Endocrine / ENT Surgery"
+      "HPB / Transplant Surgery", "Endocrine / ENT Surgery", "Wound Care"
     ]
   },
   {
