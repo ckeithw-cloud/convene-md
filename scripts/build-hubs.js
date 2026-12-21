@@ -473,6 +473,36 @@ function main() {
     if (retired[from]) { delete retired[from]; warn.push(`hand-written redirect already covers ${from}`); }
   }
 
+  // Cloudflare caps _redirects at 100 rules and REFUSES THE WHOLE DEPLOY above it:
+  //   Invalid _redirects configuration:
+  //   Line 120: Maximum number of dynamic _redirects rules limit of 100 exceeded [code: 100324]
+  // That is what broke the site between 2026-12-15 and 2026-12-21. The 15 December build
+  // pushed the file to 103 rules, every build after it failed at the deploy step, and
+  // convene.md went on serving the 11 December build for six days while git, the repo and
+  // the site itself all looked healthy.
+  //
+  // An age cutoff does not solve this: city hubs churn as cities cross MIN_CITY in both
+  // directions, roughly 45 retirements a month, so the list would blow the cap again within
+  // weeks however old the entries are. The budget has to be a hard count.
+  //
+  // What gets dropped first, when the budget binds:
+  //   1. redirects to /browse/ — a retired COUNTRY hub pointing at a generic index is a soft
+  //      404 to Google either way, so it buys nothing a real 404 does not;
+  //   2. then the oldest, since a 301 that has been up longest has already passed on
+  //      whatever signal it was going to pass.
+  const RULE_BUDGET = 95;             // Cloudflare's hard limit is 100; leave room to add by hand
+  const roomForGenerated = RULE_BUDGET - handWritten.size;
+  const ranked = Object.entries(retired).sort((a, b) =>
+    (a[1].to === "/browse/" ? 1 : 0) - (b[1].to === "/browse/" ? 1 : 0) ||
+    String(b[1].retired).localeCompare(String(a[1].retired)) ||
+    a[0].localeCompare(b[0]));
+  if (ranked.length > roomForGenerated) {
+    for (const [url] of ranked.slice(roomForGenerated)) delete retired[url];
+    warn.push(`_redirects budget: kept ${roomForGenerated} of ${ranked.length} retired-hub rules `
+      + `(Cloudflare's limit is 100 and it rejects the whole deploy above it); `
+      + `${ranked.length - roomForGenerated} oldest or /browse/-bound rule(s) dropped, those URLs now 404`);
+  }
+
   fs.writeFileSync(RETIRED_FILE, JSON.stringify(Object.fromEntries(
     Object.entries(retired).sort(([a], [b]) => a.localeCompare(b))), null, 2) + "\n");
 

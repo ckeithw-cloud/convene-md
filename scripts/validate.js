@@ -67,6 +67,25 @@ const err = (m) => errors.push(m);
 })();
 
 
+// Cloudflare rejects a deploy whose _redirects holds more than 100 rules, and it rejects
+// the WHOLE deploy: the site keeps serving the previous build while git, the repo and the
+// site all look fine. That is exactly how convene.md served an 11 December build until
+// 21 December. build-hubs.js budgets the generated block, but a hand-written rule added
+// above it can still tip the file over, so check the finished file -- here, in a second,
+// rather than in Cloudflare six days later.
+(() => {
+  const REDIRECTS = path.join(__dirname, "..", "_redirects");
+  if (!fs.existsSync(REDIRECTS)) return;              // no redirects file is fine
+  const rules = fs.readFileSync(REDIRECTS, "utf8")
+    .split("\n").filter((l) => l.trim().startsWith("/")).length;
+  if (rules > 95) {
+    err(`_redirects holds ${rules} rules. Cloudflare's limit is 100 and it refuses the entire `
+      + `deploy above it, leaving the previous build live. Keep it at 95 or fewer: lower `
+      + `RULE_BUDGET in scripts/build-hubs.js, or remove a hand-written rule.`);
+  }
+})();
+
+
 // The specialty taxonomy lives in THREE places and none can import from the others:
 // SPECIALTY_GROUPS in script.js (canonical — it also assigns the pin colour), the set above,
 // and SPECIALTIES in scripts/signup-block.js (the submit form's dropdown). Adding "Wound Care"

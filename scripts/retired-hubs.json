@@ -291,10 +291,6 @@
     "to": "/country/brazil/",
     "retired": "2026-11-02"
   },
-  "/city/seattle-washington/": {
-    "to": "/browse/",
-    "retired": "2026-10-20"
-  },
   "/city/shenzhen/": {
     "to": "/country/china/",
     "retired": "2026-12-10"
@@ -318,10 +314,6 @@
   "/city/the-woodlands/": {
     "to": "/country/usa/",
     "retired": "2026-11-09"
-  },
-  "/city/tunis/": {
-    "to": "/browse/",
-    "retired": "2026-10-20"
   },
   "/city/utrecht/": {
     "to": "/country/netherlands/",
@@ -347,18 +339,6 @@
     "to": "/browse/",
     "retired": "2026-12-10"
   },
-  "/country/botswana/": {
-    "to": "/browse/",
-    "retired": "2026-10-20"
-  },
-  "/country/dominican-republic/": {
-    "to": "/browse/",
-    "retired": "2026-10-20"
-  },
-  "/country/georgia/": {
-    "to": "/browse/",
-    "retired": "2026-11-02"
-  },
   "/country/ireland/": {
     "to": "/browse/",
     "retired": "2026-11-16"
@@ -367,17 +347,9 @@
     "to": "/browse/",
     "retired": "2026-12-10"
   },
-  "/country/nicaragua/": {
-    "to": "/browse/",
-    "retired": "2026-10-20"
-  },
   "/country/serbia/": {
     "to": "/browse/",
     "retired": "2026-11-09"
-  },
-  "/country/sri-lanka/": {
-    "to": "/browse/",
-    "retired": "2026-11-02"
   },
   "/country/tunisia/": {
     "to": "/browse/",
@@ -386,9 +358,5 @@
   "/country/uganda/": {
     "to": "/browse/",
     "retired": "2026-12-10"
-  },
-  "/country/uruguay/": {
-    "to": "/browse/",
-    "retired": "2026-11-04"
   }
 }
