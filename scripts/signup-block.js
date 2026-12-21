@@ -15,7 +15,7 @@ const SPECIALTIES = [
   "Allergy & Immunology","Anesthesiology","Bariatric Surgery","Cardiology","Cardiothoracic Surgery",
   "Colorectal Surgery","Critical Care","Dermatology","Emergency Medicine","Endocrine / ENT Surgery",
   "Endocrinology","Family Medicine","Gastroenterology","General Surgery","Geriatrics",
-  "HPB / Transplant Surgery","Hematology","Hospital Medicine","Infectious Disease","Internal Medicine",
+  "HPB / Transplant Surgery","Hematology","Hospital Medicine","Infectious Disease","Integrative Medicine","Internal Medicine",
   "Lifestyle & Preventive Medicine","Medical Oncology","Nephrology","Neurology","Neurosurgery",
   "Obstetrics & Gynecology","Ophthalmology","Orthopedic Surgery","Pain Medicine",
   "Palliative & Supportive Care","Pathology","Pediatric Surgery","Pediatrics",

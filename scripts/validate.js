@@ -33,6 +33,7 @@ const VALID_SPECIALTIES = new Set([
   "Emergency Medicine", "Anesthesiology", "Critical Care", "Hospital Medicine", "Radiology",
   "Family Medicine", "Pediatrics", "Obstetrics & Gynecology", "Geriatrics",
   "Sports & Wilderness Medicine", "Sports Medicine", "Lifestyle & Preventive Medicine",
+  "Integrative Medicine",
   "Pathology", "Dermatology", "Ophthalmology"
 ]);
 

@@ -29235,5 +29235,19 @@ const CONFERENCES = [
     url: "https://vcu.cloud-cme.com/default.aspx?P=0&EID=42767",
     organizer: "Virginia Commonwealth University",
     description: "A one-day conference at the Marriott Downtown Richmond for surgery, trauma, transplant and primary care. 7.00 AMA PRA Category 1 credits."
+  },
+  {
+    name: "Integrative Medicine Conference 2027",
+    specialty: "Integrative Medicine",
+    year: 2027,
+    startDate: "2027-03-11",
+    endDate: "2027-03-12",
+    city: "Tucson",
+    country: "USA",
+    lat: 32.2226,
+    lng: -110.9747,
+    url: "https://uarizona.cloud-cme.com/default.aspx?P=0&EID=55301",
+    organizer: "Andrew Weil Center for Integrative Medicine, University of Arizona",
+    description: "Two days at the Andrew Weil Center on integrative medicine research and practice. 10.00 AMA PRA Category 1 credits."
   }
 ];

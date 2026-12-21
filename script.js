@@ -51,7 +51,10 @@ const SPECIALTY_GROUPS = [
     name: "Lifestyle & sports",
     color: "#00bcd4",
     cls: "g-life",
-    specialties: ["Sports & Wilderness Medicine", "Sports Medicine", "Lifestyle & Preventive Medicine"]
+    specialties: [
+      "Sports & Wilderness Medicine", "Sports Medicine", "Lifestyle & Preventive Medicine",
+      "Integrative Medicine"
+    ]
   },
   {
     name: "Diagnostic & other",
