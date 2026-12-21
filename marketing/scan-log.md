@@ -932,3 +932,60 @@ where the volume sits.
 - `update-prompt.md` still drives the weekly job off the flagship acronym
   list. Until that list is widened with the societies found here, the
   weekly diff will keep missing their future editions.
+
+---
+
+## 2026-12-21 — weekly update
+
+Diff 642 live records: 0 changed, 0 gone, 12 new. Recurrence sweep 306 gaps,
+38 with a future date on their own page. sciconf 609 cards, 57 candidates,
+0 date-drift. No form submissions this week.
+
+**Added 10.** Eight from the CloudCME diff, each verified on its own course
+page for AMA PRA Category 1 credit and physician audience: Superbowl Medical
+Summit (Cedars-Sinai, 7.00), AI Across the Imaging Workflow (UCLA, 6.00),
+Updates in Gastroenterology & Hepatology (Stanford/Sonoma, 19.00), UCLA HIV
+Symposium (5.25), NFP-RISE (CHOP, 6.00), Healing Through Food (OSU, 12.00),
+Travel Medicine & Global Health (UW, 15.00), CHD Anesthesia C.A.R.E. (CHOP,
+9.00). Two from the recurrence sweep, verified at the organising society:
+Surgical Innovation Summit 2027 (ESCP with EAES/EHS/ESSO, Amsterdam) and
+AAAM 2027 (Rennes — a new French city).
+
+**Rolled forward 4.** EM & Acute Care Year in Review → Key West, 29 Nov–3 Dec
+2027; LIBSS → London, 25–26 Nov 2027; NPSA → Portland, 11–13 Nov 2027 (from
+Seattle); ESCP → Geneva, 22–24 Sep 2027 (from Prague).
+
+**Date correction.** APHRS Summit 2027 Shenzhen was held as 20 February only.
+Three sources disagreed: our row said one day, the sciconf registration site
+said 19–21, and aphrs.org — the organising society — says 19–20, with
+industry-sponsored pre-summit sessions on the 19th and the main programme on
+the 20th. Took the society's own page. The sciconf card's 21st is the
+registration window in the end-date slot, the documented failure mode there.
+
+**Declined 1.** Stanford "Holding Complexity, Creating Connections" carries
+10.00 AMA PRA Category 1 credits but is subtitled *The Art and Impact of
+Pediatric Social Work in Healthcare* and lists its professions as Social
+Welfare and Non-clinical. Credits alone would have let it through.
+
+**Held.** AASLD TLM27 a fourth week: aasld.org now publishes a first day
+(12 November 2027) and a city (Philadelphia) but still no end date, and
+tlm-27 still returns 403. Guessing the length is how a five-day congress
+becomes a one-day row.
+
+**Durable follow-ups**
+- The CCME "Emergency Medicine & Acute Care: The Year in Review" series runs
+  **seven** 2027 editions — Vail, Maui, Las Vegas, Hilton Head, New York,
+  Girdwood and Key West — all on one evergreen `/course/ema/locations` URL
+  with no per-edition links. Only Key West could be taken, as a roll-forward
+  of the row already pointing there. The other six are verified, dated,
+  venued, and unaddable under rule 1. With Columbia's three, the shared-URL
+  problem is now blocking **nine** confirmed conferences.
+- `recurrence-ignore.json` is still `{}`. Every dead end found since it was
+  created has been re-judged by hand each week — the SASMO pharma activity
+  expiry (`ZA-6886`) for the third time this run. The suppression mechanism
+  exists and has never been used.
+- The sciconf drift check only compares rows whose own URL is a sciconf
+  subdomain. The APHRS Summit date error sat in a row citing aphrs.org, so
+  the scanner reported 0 drift while the drift was on its own listing.
+- Alpine Colorectal Meeting 2027 (31 Jan–2 Feb, Switzerland) skipped: ESCP
+  lists it without a city.

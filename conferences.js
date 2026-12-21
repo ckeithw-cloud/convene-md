@@ -746,18 +746,18 @@ const CONFERENCES = [
     description: "Annual meeting for cataract, refractive and anterior segment surgery, at the San Diego Convention Center."
   },
   {
-    name: "ESCP 2026 — 21st Scientific Annual Meeting of the European Society of Coloproctology",
+    name: "ESCP 2027 — 22nd Scientific Meeting of the European Society of Coloproctology",
     specialty: "Colorectal Surgery",
-    year: 2026,
-    startDate: "2026-09-23",
-    endDate: "2026-09-25",
-    city: "Prague",
-    country: "Czech Republic",
-    lat: 50.0755,
-    lng: 14.4378,
+    year: 2027,
+    startDate: "2027-09-22",
+    endDate: "2027-09-24",
+    city: "Geneva",
+    country: "Switzerland",
+    lat: 46.2044,
+    lng: 6.1432,
     url: "https://www.escp.eu.com/",
     organizer: "European Society of Coloproctology",
-    description: "Europe's leading colorectal congress at the Prague Congress Centre."
+    description: "The society's 22nd annual scientific meeting, moving from Prague to Geneva."
   },
   {
     name: "AAST 85th Annual Meeting 2026",
@@ -1558,18 +1558,18 @@ const CONFERENCES = [
     description: "52nd annual meeting of the WTSA at Black Desert Resort, southern Utah."
   },
   {
-    name: "North Pacific Surgical Association Annual Meeting 2026",
+    name: "North Pacific Surgical Association Annual Meeting 2027",
     specialty: "General Surgery",
-    year: 2026,
-    startDate: "2026-11-12",
-    endDate: "2026-11-14",
-    city: "Seattle",
+    year: 2027,
+    startDate: "2027-11-11",
+    endDate: "2027-11-13",
+    city: "Portland",
     country: "USA",
-    lat: 47.6062,
-    lng: -122.3321,
+    lat: 45.5152,
+    lng: -122.6784,
     url: "https://www.northpacificsurgical.org/npsa-annual-meeting/",
     organizer: "North Pacific Surgical Association",
-    description: "Pacific Northwest regional surgical meeting at the Lotte Hotel Seattle."
+    description: "The association's annual meeting, moving from Seattle to the Porter Hotel in Portland."
   },
   {
     name: "Mayfield Winter Clinics for Cranial & Spinal Surgery 2027",
@@ -6767,18 +6767,18 @@ const CONFERENCES = [
     description: "Emergency medicine CME at the Wailea Beach Marriott on Maui's south shore."
   },
   {
-    name: "Emergency Medicine & Acute Care: The Year in Review — Key West 2026",
+    name: "Emergency Medicine & Acute Care: The Year in Review — Key West 2027",
     specialty: "Emergency Medicine",
-    year: 2026,
-    startDate: "2026-11-30",
-    endDate: "2026-12-04",
+    year: 2027,
+    startDate: "2027-11-29",
+    endDate: "2027-12-03",
     city: "Key West",
     country: "USA",
     lat: 24.5551,
-    lng: -81.7800,
+    lng: -81.78,
     url: "https://courses.ccme.org/course/ema/locations",
     organizer: "Center for Medical Education",
-    description: "Annual literature review course for emergency clinicians at the Casa Marina Key West."
+    description: "Five days at the Casa Marina Key West, the long-running December edition of the series. Up to 20.00 AMA PRA Category 1 credits."
   },
   {
     name: "UCSF High Risk Emergency Medicine Hawaii 2027",
@@ -18877,18 +18877,18 @@ const CONFERENCES = [
     description: "At Kap Europa, Osloer Strasse, including the 9th OAGB Summit; 12 CME points from the Medical Association of Hesse plus 3 per workshop."
   },
   {
-    name: "7th London International Bariatric Surgery Symposium",
+    name: "London International Bariatric Surgery Symposium 2027",
     specialty: "Bariatric Surgery",
-    year: 2026,
-    startDate: "2026-11-26",
-    endDate: "2026-11-27",
+    year: 2027,
+    startDate: "2027-11-25",
+    endDate: "2027-11-26",
     city: "London",
     country: "UK",
     lat: 51.5074,
     lng: -0.1278,
     url: "https://libss.org/",
     organizer: "London International Bariatric Surgery Symposium",
-    description: "At Homerton University Hospital; the Royal College of Surgeons of England has awarded up to 14.5 points."
+    description: "Two days at Homerton University Hospital. The 2026 edition drew over 220 attendees from 31 countries."
   },
   {
     name: "KSMBS 2026 Autumn Meeting",
@@ -27910,7 +27910,7 @@ const CONFERENCES = [
     name: "APHRS Summit 2027 — Arrhythmia Symposium",
     specialty: "Cardiology",
     year: 2027,
-    startDate: "2027-02-20",
+    startDate: "2027-02-19",
     endDate: "2027-02-20",
     city: "Shenzhen",
     country: "China",
@@ -27918,7 +27918,7 @@ const CONFERENCES = [
     lng: 114.0579,
     url: "https://www.aphrs.org/meetings/aphrs-summit-meeting-arrhythmia-symposium/701-aphrs-summit-2027-shenzhen-china",
     organizer: "Asia Pacific Heart Rhythm Society",
-    description: "A one-day arrhythmia symposium held in conjunction with CardioRhythm 2027."
+    description: "Held in conjunction with CardioRhythm 2027: industry-sponsored pre-summit sessions on 19 February, the main Summit programme on 20 February."
   },
   {
     name: "25th Annual Fall Conference on Emergency Medicine & Acute Care — Guanacaste 2026",
@@ -29067,5 +29067,145 @@ const CONFERENCES = [
     url: "https://bcs-bcs-cvd-prevention-course.eventsairsite.com/",
     organizer: "British Cardiovascular Society",
     description: "A one-day course on cardiovascular disease prevention, CPD accredited by the Royal College of Physicians."
+  },
+  {
+    name: "2027 Superbowl Medical Summit",
+    specialty: "Sports Medicine",
+    year: 2027,
+    startDate: "2027-02-12",
+    endDate: "2027-02-12",
+    city: "Los Angeles",
+    country: "USA",
+    lat: 34.0522,
+    lng: -118.2437,
+    url: "https://cedars.cloud-cme.com/default.aspx?P=0&EID=34236",
+    organizer: "Cedars-Sinai",
+    description: "A one-day sports medicine summit at the Harvey Morse Conference Center, carrying 7.00 AMA PRA Category 1 credits for emergency medicine, orthopaedics and PM&R."
+  },
+  {
+    name: "AI Across the Imaging Workflow: Preparing Radiologists for an AI-Enabled Practice",
+    specialty: "Radiology",
+    year: 2027,
+    startDate: "2027-02-20",
+    endDate: "2027-02-20",
+    city: "Los Angeles",
+    country: "USA",
+    lat: 34.0522,
+    lng: -118.2437,
+    url: "https://ucla.cloud-cme.com/default.aspx?P=0&EID=9801",
+    organizer: "UCLA Health",
+    description: "A one-day course at the Tamkin Auditorium on foundation models, quantitative imaging and responsible AI implementation. 6.00 AMA PRA Category 1 credits."
+  },
+  {
+    name: "5th Annual Updates in Gastroenterology & Hepatology",
+    specialty: "Gastroenterology",
+    year: 2027,
+    startDate: "2027-04-07",
+    endDate: "2027-04-10",
+    city: "Sonoma",
+    country: "USA",
+    lat: 38.2919,
+    lng: -122.458,
+    url: "https://stanford.cloud-cme.com/default.aspx?P=0&EID=60346",
+    organizer: "Stanford Medicine",
+    description: "Four days at the Fairmont Sonoma Mission Inn covering motility, IBD, pancreaticobiliary disease and liver disorders. 19.00 AMA PRA Category 1 credits."
+  },
+  {
+    name: "22nd Annual UCLA HIV Symposium — Tough Decisions Made Easier",
+    specialty: "Infectious Disease",
+    year: 2027,
+    startDate: "2027-04-20",
+    endDate: "2027-04-20",
+    city: "Los Angeles",
+    country: "USA",
+    lat: 34.0522,
+    lng: -118.2437,
+    url: "https://ucla.cloud-cme.com/default.aspx?P=0&EID=9777",
+    organizer: "UCLA Health",
+    description: "A one-day symposium at The California Endowment on simplified HIV treatment, comorbidity management and PrEP. 5.25 AMA PRA Category 1 credits."
+  },
+  {
+    name: "NFP-RISE Conference 2027",
+    specialty: "Pediatrics",
+    year: 2027,
+    startDate: "2027-05-07",
+    endDate: "2027-05-07",
+    city: "Philadelphia",
+    country: "USA",
+    lat: 39.9526,
+    lng: -75.1652,
+    url: "https://chop.cloud-cme.com/default.aspx?P=0&EID=23056",
+    organizer: "Children's Hospital of Philadelphia",
+    description: "Evidence-based education on prenatal substance exposure, MOUD in pregnancy and Eat, Sleep, Console, at the Roberts Center for Pediatric Research. 6.00 AMA PRA Category 1 credits."
+  },
+  {
+    name: "2027 Healing Through Food Summit",
+    specialty: "Lifestyle & Preventive Medicine",
+    year: 2027,
+    startDate: "2027-06-03",
+    endDate: "2027-06-04",
+    city: "Tahlequah",
+    country: "USA",
+    lat: 35.9154,
+    lng: -94.9697,
+    url: "https://osu.cloud-cme.com/default.aspx?P=0&EID=4592",
+    organizer: "Oklahoma State University College of Medicine",
+    description: "Two days on culinary and lifestyle medicine at the OSU College of Medicine at the Cherokee Nation. 12.00 AMA PRA Category 1 credits and AOA Category 1-A."
+  },
+  {
+    name: "21st Update: Travel Medicine and Global Health",
+    specialty: "Infectious Disease",
+    year: 2027,
+    startDate: "2027-06-24",
+    endDate: "2027-06-25",
+    city: "Seattle",
+    country: "USA",
+    lat: 47.6062,
+    lng: -122.3321,
+    url: "https://uw.cloud-cme.com/default.aspx?P=0&EID=19014",
+    organizer: "University of Washington School of Medicine",
+    description: "Two days at the South Lake Union campus on travel medicine, antimicrobial resistance and global health for non-specialists. 15.00 AMA PRA Category 1 credits."
+  },
+  {
+    name: "CHD Anesthesia Readiness: Elevate with Simulation (C.A.R.E.) 2027",
+    specialty: "Anesthesiology",
+    year: 2027,
+    startDate: "2027-11-06",
+    endDate: "2027-11-06",
+    city: "Philadelphia",
+    country: "USA",
+    lat: 39.9526,
+    lng: -75.1652,
+    url: "https://chop.cloud-cme.com/default.aspx?P=0&EID=23525",
+    organizer: "Children's Hospital of Philadelphia",
+    description: "A one-day simulation-based course in congenital heart disease anaesthesia for paediatric anaesthesiologists. 9.00 AMA PRA Category 1 credits."
+  },
+  {
+    name: "Surgical Innovation Summit 2027",
+    specialty: "Colorectal Surgery",
+    year: 2027,
+    startDate: "2027-01-21",
+    endDate: "2027-01-22",
+    city: "Amsterdam",
+    country: "Netherlands",
+    lat: 52.3702,
+    lng: 4.8952,
+    url: "https://www.escp.eu.com/conference-and-events/surgical-innovation-summit-2027",
+    organizer: "ESCP with EAES, EHS and ESSO",
+    description: "Four European surgical societies convene in Amsterdam to examine innovation across colorectal, endoscopic, hernia and oncologic surgery."
+  },
+  {
+    name: "AAAM 2027 — 12th Advances Against Aspergillosis and Mucormycosis",
+    specialty: "Infectious Disease",
+    year: 2027,
+    startDate: "2027-02-25",
+    endDate: "2027-02-27",
+    city: "Rennes",
+    country: "France",
+    lat: 48.1173,
+    lng: -1.6778,
+    url: "https://aaam2027.org/",
+    organizer: "Advances Against Aspergillosis and Mucormycosis",
+    description: "The twelfth biennial congress on invasive mould disease, hosted in Brittany with Rennes Teaching Hospital."
   }
 ];

@@ -251,16 +251,16 @@
     "to": "/country/usa/",
     "retired": "2026-10-20"
   },
+  "/city/papagayo/": {
+    "to": "/country/costa-rica/",
+    "retired": "2026-12-21"
+  },
   "/city/pasay-city/": {
     "to": "/country/philippines/",
     "retired": "2026-11-30"
   },
   "/city/penang/": {
     "to": "/country/malaysia/",
-    "retired": "2026-11-23"
-  },
-  "/city/portland/": {
-    "to": "/country/usa/",
     "retired": "2026-11-23"
   },
   "/city/prague/": {
@@ -302,10 +302,6 @@
   "/city/somerville/": {
     "to": "/country/usa/",
     "retired": "2026-12-10"
-  },
-  "/city/sonoma/": {
-    "to": "/country/usa/",
-    "retired": "2026-11-23"
   },
   "/city/southampton/": {
     "to": "/country/uk/",

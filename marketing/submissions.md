@@ -50,3 +50,9 @@ record: it named the "International Society" (it is the Symposium) and the city 
 The Addiction and Neurology "World Conference" submissions both claim 13-15 September 2027
 in Miami. One operator selling one event as several is the clearest mill tell in this log,
 and worth remembering if a new domain shows up with familiar dates.
+
+## 2026-12-21 — none
+
+`in:inbox subject:"New conference submission"` returned nothing. The inbox is
+the state machine, so an empty result means every submission to date has been
+triaged, not that the check was skipped.

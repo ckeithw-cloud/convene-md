@@ -260,6 +260,43 @@ function deployState() {
   return { branch, upstream, ahead, dirty, log, pendingConfs };
 }
 
+// Whether a commit is PUSHED and whether it is LIVE are different questions, and for six
+// days in December 2026 the answer differed: a221357a sat on origin/main while Cloudflare
+// kept serving 0bd474e9's build, and this report said "everything below is live" every time.
+// Git can only see the push. The only honest liveness test is to fetch the deployed asset
+// and compare it with the one in HEAD, so that is what this does. A failed fetch reports
+// "could not verify" -- it never reports live, because not knowing is not the same as fine.
+async function liveState() {
+  const md5 = (s) => require("crypto").createHash("md5").update(s).digest("hex");
+  let headHash = null;
+  try { headHash = md5(git(["show", "HEAD:conferences.js"], "")); } catch (e) { /* no-op */ }
+  if (!headHash) return { ok: false, reason: "could not read conferences.js from HEAD" };
+  try {
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), 45000);
+    const r = await fetch("https://convene.md/conferences.js", { signal: ctl.signal });
+    clearTimeout(t);
+    if (!r.ok) return { ok: false, reason: `convene.md/conferences.js returned HTTP ${r.status}` };
+    // git() trims its output, so the fetched copy is trimmed too: otherwise a trailing
+    // newline alone makes every comparison fail and the report cries "not live" forever.
+    const liveHash = md5((await r.text()).trim());
+    if (liveHash === headHash) return { ok: true, live: true, hash: liveHash };
+    // Name the commit the site IS serving, when it is one we still have, so a stall says how
+    // far behind it is rather than just "not live".
+    let behind = null;
+    const log = (git(["log", "--format=%H", "-40"], "") || "").split("\n").filter(Boolean);
+    for (let i = 0; i < log.length; i++) {
+      if (md5(git(["show", `${log[i]}:conferences.js`], "")) === liveHash) {
+        behind = { sha: log[i].slice(0, 8), commits: i };
+        break;
+      }
+    }
+    return { ok: true, live: false, headHash, liveHash, behind };
+  } catch (e) {
+    return { ok: false, reason: `could not reach convene.md (${e.message})` };
+  }
+}
+
 function table(rows, label) {
   if (!rows.length) return `_none recorded_\n`;
   const w = Math.max(label.length, ...rows.map((r) => String(r.k).length));
@@ -316,8 +353,23 @@ function table(rows, label) {
       md += `tree — commit or discard before pushing so a half-finished edit does not ship.\n\n`;
     }
   } else if (dep.upstream) {
-    md += `## Deploy\n\nUp to date with \`${dep.upstream}\` — everything below is live`;
-    md += `${dep.dirty ? `, though ${dep.dirty} file(s) are uncommitted` : ""}.\n\n`;
+    const L = await liveState();
+    if (!L.ok) {
+      md += `## Deploy\n\n`;
+      md += `Pushed to \`${dep.upstream}\`, but **whether it is live could not be verified** — `;
+      md += `${L.reason}. Check the Cloudflare Pages dashboard before trusting the figures below.`;
+    } else if (L.live) {
+      md += `## Deploy\n\n`;
+      md += `Pushed to \`${dep.upstream}\` and **verified live**: the \`conferences.js\` `;
+      md += `convene.md is serving is byte-identical to HEAD (\`${L.hash.slice(0, 8)}\`).`;
+    } else {
+      md += `## ⚠︎ Pushed but NOT LIVE\n\n`;
+      md += `\`${dep.upstream}\` has the work, but convene.md is still serving an older build`;
+      md += L.behind ? ` — \`${L.behind.sha}\`, ${L.behind.commits} commit(s) back` : ``;
+      md += `. The deploy did not happen: open the Cloudflare Pages dashboard and retry it. `;
+      md += `Nothing below reflects what visitors see.`;
+    }
+    md += `${dep.dirty ? ` Also ${dep.dirty} file(s) are uncommitted.` : ""}\n\n`;
   }
 
   // At convene.md's current volume Cloudflare's adaptive sampling scales a handful of real
