@@ -29249,5 +29249,19 @@ const CONFERENCES = [
     url: "https://uarizona.cloud-cme.com/default.aspx?P=0&EID=55301",
     organizer: "Andrew Weil Center for Integrative Medicine, University of Arizona",
     description: "Two days at the Andrew Weil Center on integrative medicine research and practice. 10.00 AMA PRA Category 1 credits."
+  },
+  {
+    name: "Surfers Medical Association — Tavarua, Fiji 2027",
+    specialty: "Sports & Wilderness Medicine",
+    year: 2027,
+    startDate: "2027-06-26",
+    endDate: "2027-07-03",
+    city: "Tavarua",
+    country: "Fiji",
+    lat: -17.8511,
+    lng: 177.1944,
+    url: "https://surfersmedicalassociation.org/product/tavarua-conference-june-2025/",
+    organizer: "Surfers Medical Association",
+    description: "The 41st year the SMA has met on Tavarua: seven nights Saturday to Saturday, with members presenting medical topics in the evenings. Members only, $515 conference fee plus resort accommodation."
   }
 ];
